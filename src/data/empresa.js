@@ -63,6 +63,13 @@ export const empresa = {
       foto: "/images/lorelai.jpeg",
       alt: "Foto de Lorelai Nogueira",
       descricao: "Especialista em gestão administrativa e marketing digital, chegou para organizar os processos internos e ampliar a presença da empresa no mercado."
+    },
+    {
+      nome: "Ricardo Nogueira",
+      cargo: "Especialista em Segurança da Informação",
+      foto: "/images/ricardo.png",
+      alt: "Foto de Ricardo Nogueira",
+      descricao: "Especialista em segurança da informação, responsável por proteger os dados e sistemas da empresa, identificar vulnerabilidades e implementar medidas de segurança."
     }
   ]
 };
