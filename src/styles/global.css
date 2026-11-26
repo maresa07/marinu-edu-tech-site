@@ -1,9 +1,12 @@
 /* src/styles/global.css */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap');
+
 :root {
   /* Paleta de Cores baseada no Logo */
-  --cor-primaria: #0d1520; /* Quase preto */
-  --cor-secundaria: #0058ec; /* Azul escuro do degradê (links e botões) */
-  --cor-destaque: #008ff7; /* Azul claro do degradê (decorativo) */
+  --cor-primaria: #01106B; /* Quase preto */
+  --cor-secundaria: #0449d3; /* Azul escuro do degradê (links e botões) */
+  --cor-destaque: #5B0FE4; /* Azul claro do degradê (decorativo) */
+  --cor-terciaria:  #0530b3;
   --cor-fundo: #ffffff;
   --cor-fundo-alt: #f8fafc;
   --cor-texto: #334155;
@@ -41,8 +44,7 @@
 }
 
 body {
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
-    Oxygen, Ubuntu, Cantarell, sans-serif;
+  font-family: 'Poppins', sans-serif;
   background-color: var(--cor-fundo);
   color: var(--cor-texto);
   line-height: 1.6;
@@ -102,6 +104,6 @@ a:hover {
 }
 
 .btn:hover {
-  background-color: var(--cor-primaria);
+  background-color: var(--cor-terciaria);
   text-decoration: none;
 }
