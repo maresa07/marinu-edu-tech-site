@@ -21,8 +21,12 @@ export const empresa = {
       descricao: "Promover soluções tecnológicas que contribuam para uma educação mais acessível e inclusiva."
     },
     {
-      titulo: "Ética e responsabilidade",
-      descricao: "Atuar com transparência, respeito e responsabilidade no desenvolvimento de tecnologias."
+      titulo: "Ética",
+      descricao: "Agir com integridade, transparência e respeito, fazendo o que é certo em todas as nossas relações."
+    },
+    {
+      titulo: "Responsabilidade",
+      descricao: "Assumir o compromisso com as nossas entregas e respondemos pelo impacto das nossas decisões nas pessoas e na sociedade."
     },
     {
       titulo: "Colaboração",
@@ -59,17 +63,17 @@ export const empresa = {
     },
     {
       nome: "Lorelai Nogueira",
-      cargo: "Gestora Administrativa e Analista de Marketing Digital",
+      cargo: "Gestora Administrativa e Analista em Marketing Digital",
       foto: "/images/lorelai.jpeg",
       alt: "Foto de Lorelai Nogueira",
-      descricao: "Especialista em gestão administrativa e marketing digital, chegou para organizar os processos internos e ampliar a presença da empresa no mercado."
+      descricao: "Especialista em Gestão Administrativa e Marketing Digital, chegou para organizar os processos internos e ampliar a presença da empresa no mercado."
     },
     {
       nome: "Ricardo Nogueira",
-      cargo: "Especialista em Segurança da Informação",
+      cargo: "Especialista em Segurança da Informação e Analista em Banco de Dados",
       foto: "/images/ricardo.png",
       alt: "Foto de Ricardo Nogueira",
-      descricao: "Especialista em segurança da informação, responsável por proteger os dados e sistemas da empresa, identificar vulnerabilidades e implementar medidas de segurança."
+      descricao: "Especialista em Segurança da Informação e em Banco de Dados, responsável por proteger os dados e sistemas da empresa, identificar vulnerabilidades e implementar medidas de segurança."
     }
   ]
 };

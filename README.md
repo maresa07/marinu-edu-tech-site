@@ -13,4 +13,5 @@ Desenvolver softwares e soluções tecnológicas inovadoras para a área da educ
 ## Equipe
 - **Maresa Nascimento** — Diretora Executiva e Arquiteta de Software 
 - **Emanuele Carvalho** — Vice Diretora e Desenvolvedora Back-end  
-- **Lorelai Nogueira** — Gestora Administrativa e Analista de Marketing Digital 
+- **Lorelai Nogueira** — Gestora Administrativa e Analista em Marketing Digital 
+- **Ricardo Nogueira** — Especialista em segurança da informação e Analista em Banco de Dados
