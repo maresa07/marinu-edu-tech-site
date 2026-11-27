@@ -9,6 +9,7 @@
   --cor-terciaria:  #388bbb;
   --cor-fundo: #ffffff;
   --cor-fundo-alt: #f8fafc;
+  --cor-fundo-cartao: #f8fafc;
   --cor-texto: #181e25;
   --cor-texto-secundario: #181e25;
   --cor-texto-invertido: #ffffff;
@@ -106,4 +107,14 @@ a:hover {
 .btn:hover {
   background-color: #0449d3;
   text-decoration: none;
+}
+
+.banner-empresa {
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: var(--borda-raio);
+    border: 2px solid var(--cor-borda);
+    margin-bottom: 30px;
+
 }
