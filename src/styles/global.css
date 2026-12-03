@@ -7,7 +7,7 @@
   --cor-secundaria: #0449d3; 
   --cor-terciaria:  #388bbb;
   --cor-destaque: #5B0FE4; 
-  --cor-fundo: #ffffff;
+  --cor-fundo: #e1eaf5;
   --cor-fundo-alt: #f8fafc;
   --cor-fundo-cartao: #f8fafc;
   --cor-borda: #0449d3;
@@ -106,7 +106,7 @@ a:hover {
 }
 
 .btn:hover {
-  background-color: #0449d3;
+  background-color: #5B0FE4;
   text-decoration: none;
 }
 
