@@ -3,18 +3,19 @@
 
 :root {
   /* Paleta de Cores baseada no Logo */
-  --cor-primaria: #01106B; /* Quase preto */
-  --cor-secundaria: #0449d3; /* Azul escuro do degradê (links e botões) */
-  --cor-destaque: #5B0FE4; /* Azul claro do degradê (decorativo) */
+  --cor-primaria: #01106B; 
+  --cor-secundaria: #0449d3; 
   --cor-terciaria:  #388bbb;
+  --cor-destaque: #5B0FE4; 
   --cor-fundo: #ffffff;
   --cor-fundo-alt: #f8fafc;
   --cor-fundo-cartao: #f8fafc;
+  --cor-borda: #0449d3;
   --cor-texto: #181e25;
   --cor-texto-secundario: #181e25;
   --cor-texto-invertido: #ffffff;
   --cor-texto-invertido-suave: #cbd5e1;
-  --cor-borda: #0449d3;
+  
   
   /* Variável para o Hero */
   --cor-hero-fim: #5B0FE4;
@@ -109,12 +110,3 @@ a:hover {
   text-decoration: none;
 }
 
-.banner-empresa {
-    width: 100%;
-    object-fit: cover;
-    object-position: center;
-    border-radius: var(--borda-raio);
-    border: 2px solid var(--cor-borda);
-    margin-bottom: 30px;
-
-}
